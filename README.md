@@ -1,4 +1,4 @@
-# 1. git
+# 1. git/git_github test
 로컬 저장소
 
 <br>
